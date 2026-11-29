@@ -1,0 +1,8 @@
+name: "Seerr"
+category: ["Media", "Arr"]
+source: "https://github.com/seerr-team/seerr"
+website: "https://docs.seerr.dev/"
+docker: "https://hub.docker.com/r/seerr/seerr"
+icon: "seerr"
+added: "2026-11-29T01:50:40+02:00"
+description: "Webová aplikace pro objevování médií a správu požadavků na filmy a seriály. Propojí se s Plexem, Jellyfinem nebo Emby a požadavky předává do Radarru či Sonarru jako uživatelská vstupní brána do automatizované Arr Suite."

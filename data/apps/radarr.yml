@@ -1,0 +1,8 @@
+name: "Radarr"
+category: ["Media", "Arr"]
+source: "https://github.com/Radarr/Radarr"
+website: "https://radarr.video/"
+docker: "https://hub.docker.com/r/linuxserver/radarr"
+icon: "radarr"
+added: "2026-11-29T01:52:40+02:00"
+description: "Nástroj pro správu a automatizaci filmové knihovny. Sleduje nové filmy, spolupracuje s indexery a download klienty a po stažení soubory automaticky importuje a organizuje. V Arr Suite může přijímat požadavky ze Seerru, vyhledávat vydání přes Prowlarr a stahovat je pomocí qBittorrentu."

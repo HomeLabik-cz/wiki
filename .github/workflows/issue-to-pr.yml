@@ -151,9 +151,15 @@ jobs:
             const addedTime = getPragueIso(rawTime);
             const icon = rawIcon ? rawIcon.toLowerCase().trim().replace(/[^a-z0-9-_]+/g, '') : fileSlug;
 
+            // Multiple tags separated by comma -> YAML list, single tag -> plain string
+            const categoryTags = category.split(',').map(t => t.trim()).filter(Boolean);
+            const categoryYaml = categoryTags.length > 1
+              ? `[${categoryTags.map(q).join(', ')}]`
+              : q(categoryTags[0] || category);
+
             const lines = [
               `name: ${q(appName)}`,
-              `category: ${q(category)}`,
+              `category: ${categoryYaml}`,
               `source: ${q(source)}`
             ];
             if (website) lines.push(`website: ${q(website)}`);

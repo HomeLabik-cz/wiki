@@ -158,10 +158,10 @@ document.addEventListener('DOMContentLoaded', () => {
       const matchingCards = appCards.filter(card => {
         const name = removeDiacritics(card.dataset.name);
         const desc = removeDiacritics(card.dataset.desc);
-        const category = card.dataset.category || '';
+        const categories = (card.dataset.category || '').split('|');
         const slug = removeDiacritics(card.dataset.slug);
 
-        const matchesCategory = (activeCategory === 'all' || category === activeCategory);
+        const matchesCategory = (activeCategory === 'all' || categories.includes(activeCategory));
         const matchesSearch = !query || name.includes(query) || desc.includes(query) || slug.includes(query);
 
         return matchesCategory && matchesSearch;

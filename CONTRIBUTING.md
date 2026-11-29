@@ -13,6 +13,8 @@
 ## 2. Kategorie
 Kategorie nejsou fixně omezené. Zadej výstižnou kategorii (např. `Media`, `Networking`, `Monitoring`, `Automatizace a IoT`, `Zálohování a úložiště` atd.). Seznam si nové kategorie automaticky uspořádá.
 
+Aplikace může mít i více tagů – v YAML souboru zapiš `category: ["Media", "Arr"]` (v issue je odděl čárkou: `Media, Arr`). Aplikace se pak zobrazí v každé z těchto kategorií.
+
 ---
 
 ## 3. Podmínky pro zařazení aplikace

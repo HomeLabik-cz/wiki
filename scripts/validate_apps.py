@@ -56,12 +56,19 @@ def validate_app_file(file_path: Path) -> list[str]:
     # Required fields (GitHub repo is required, website and docker are optional)
     required_fields = ["name", "category", "source", "description"]
     for field in required_fields:
-        if field not in data or data[field] is None or str(data[field]).strip() == "":
+        if field not in data or data[field] is None or data[field] == [] or str(data[field]).strip() == "":
             errors.append(f"Missing required field '{field}'.")
 
     # Category validation (dynamic, minimum 2 characters)
     category = data.get("category")
-    if category and len(str(category).strip()) < 2:
+    if isinstance(category, list):
+        # Multiple tags: ["Media", "Arr"]
+        if not category:
+            errors.append("Field 'category' must not be an empty list.")
+        for tag in category:
+            if not isinstance(tag, str) or len(tag.strip()) < 2:
+                errors.append(f"Each tag in 'category' must be a string with at least 2 characters (got: {tag!r}).")
+    elif category and len(str(category).strip()) < 2:
         errors.append("Field 'category' must have at least 2 characters.")
 
     # Check source URL (GitHub repository - required)

@@ -1,0 +1,7 @@
+name: "Homepage"
+category: "Dashboard"
+source: "https://github.com/gethomepage/homepage"
+website: "https://gethomepage.dev/"
+icon: "homepage"
+added: "2026-11-29T01:56:40+02:00"
+description: "Self-hosted dashboard pro přehled služeb, odkazů a informací na jednom místě. Pomocí widgetů zobrazuje také živé údaje z podporovaných aplikací a služeb — například počet běžících virtuálních strojů v Proxmox VE nebo rozsvícených světel v Home Assistantu. Dostupné widgety a jejich údaje závisí na podporované integraci a konfiguraci."

@@ -1,0 +1,8 @@
+name: "Sonarr"
+category: ["Media", "Arr"]
+source: "https://github.com/Sonarr/Sonarr"
+website: "https://sonarr.tv/"
+docker: "https://hub.docker.com/r/linuxserver/sonarr"
+icon: "sonarr"
+added: "2026-11-29T01:52:40+02:00"
+description: "Nástroj pro správu a automatizaci seriálové knihovny. Sleduje nové epizody, spolupracuje s indexery a download klienty a stažené soubory automaticky importuje a organizuje. V Arr Suite přijímá požadavky ze Seerru, vyhledává vydání přes Prowlarr a předává je qBittorrentu ke stažení."

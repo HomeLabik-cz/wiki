@@ -26,7 +26,7 @@
       {{- if and $iconName (ne $iconName "cube") (ne $iconName "none") -}}
         {{- $htmlContent = printf "<p><img src=\"https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/%s.svg\" width=\"48\" height=\"48\" alt=\"%s\" style=\"vertical-align:middle;\" /></p>" $iconName (.name | htmlEscape) -}}
       {{- end -}}
-      {{- $htmlContent = printf "%s<p>%s</p><p><strong>Kategorie:</strong> %s</p>" $htmlContent (.description | htmlEscape) (.category | htmlEscape) -}}
+      {{- $htmlContent = printf "%s<p>%s</p><p><strong>Kategorie:</strong> %s</p>" $htmlContent (.description | htmlEscape) (delimit (partial "app-categories.html" .category) ", " | htmlEscape) -}}
       {{- with .website -}}
         {{- $htmlContent = printf "%s<p><strong>Web:</strong> <a href=\"%s\">%s</a></p>" $htmlContent . . -}}
       {{- end -}}
@@ -37,11 +37,12 @@
         {{- $htmlContent = printf "%s<p><strong>Docker:</strong> <a href=\"%s\">%s</a></p>" $htmlContent . . -}}
       {{- end -}}
       <item>
-        <title>{{ .name }} ({{ .category }})</title>
+        <title>{{ .name }} ({{ delimit (partial "app-categories.html" .category) ", " }})</title>
         <link>{{ $appLink }}</link>
         <pubDate>{{ $pubDate.Format "Mon, 02 Jan 2006 15:04:05 -0700" }}</pubDate>
         <guid isPermaLink="false">app-{{ .slug }}</guid>
-        <category>{{ .category }}</category>
+        {{ range partial "app-categories.html" .category }}<category>{{ . }}</category>
+        {{ end }}
         <description>{{ printf "<![CDATA[%s]]>" $htmlContent | safeHTML }}</description>
       </item>
     {{ end }}

@@ -1,0 +1,11 @@
+{{- /* Normalizes `category` (string or list) into a slice of non-empty strings. */ -}}
+{{- $c := . -}}
+{{- $out := slice -}}
+{{- if reflect.IsSlice $c -}}
+  {{- range $c -}}
+    {{- with strings.TrimSpace (string .) -}}{{- $out = $out | append . -}}{{- end -}}
+  {{- end -}}
+{{- else if $c -}}
+  {{- with strings.TrimSpace (string $c) -}}{{- $out = slice . -}}{{- end -}}
+{{- end -}}
+{{- return $out -}}

@@ -1,0 +1,8 @@
+name: "Prowlarr"
+category: ["Media", "Arr"]
+source: "https://github.com/Prowlarr/Prowlarr"
+website: "https://prowlarr.com/"
+docker: "https://hub.docker.com/r/linuxserver/prowlarr"
+icon: "prowlarr"
+added: "2026-11-29T01:42:40+02:00"
+description: "Centrální správce a proxy pro torrentové trackery a Usenet indexery. V Arr Suite umožňuje spravovat zdroje pro Radarr a Sonarr z jednoho místa, aby mohly vyhledávat požadované filmy a epizody."

@@ -11,8 +11,8 @@ body:
     id: category
     attributes:
       label: "Kategorie"
-      description: "Zadej kategorii (např. Media, Networking, Dashboard, AI atd.)."
-      placeholder: "např. Media"
+      description: "Zadej kategorii (např. Media, Networking, Dashboard, AI atd.). Můžeš zadat více tagů oddělených čárkou."
+      placeholder: "např. Media, Arr"
     validations:
       required: true
   - type: input
