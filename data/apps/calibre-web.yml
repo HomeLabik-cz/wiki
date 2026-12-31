@@ -1,0 +1,6 @@
+name: "Calibre-web"
+category: "Media"
+source: "https://github.com/janeczku/calibre-web"
+icon: "calibre-web"
+added: "2026-12-19T16:48:10+01:00"
+description: "Webové rozhraní pro calibre knihovnu. Lze zakládat účty pro rodinu."
